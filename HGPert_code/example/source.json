@@ -1,0 +1,23 @@
+{
+  "dataset": "A375_QC_repaired_20261017",
+  "source_records": 41945,
+  "profiles": 6,
+  "conditions": 6,
+  "landmark_genes": 978,
+  "source_release_records": {
+    "input_data/perturb_processed.h5ad": {
+      "sha256": "7ad754614ee60366b416fd4d586faf23513d78e30580fd71a95f86b2159317ea",
+      "bytes": 831867614
+    },
+    "input_data/split/custom_split_model_condition_seed13.pkl": {
+      "sha256": "b4dbd0c63f840e75bbba8f946c7d811543108f77586d6fab85fa6fdf12fc084a",
+      "bytes": 146253
+    }
+  },
+  "archived_real_example_sha256": "b3862398d1c09da906ebfa2aac7db37ccd633528682ef7829570d3e453c79901",
+  "archived_real_example_metadata_sha256": "b15163da2aade1c6a630a63d602ee5a174f176c754424a8923a84affddf6d7b7",
+  "selection": "One archived profile for every combination of original train, validation or test and genetic or chemical perturbation.",
+  "example_pyg_cache": "Built from the archived expression, matched control, and condition node identifier.",
+  "original_trainer_sha256": "8e63b0f12cc1600933ed7235d35f0cddfb7d3c4a566eb48d27f0db0c7fcbf8f4",
+  "original_output_go_runner_sha256": "12c9676ac39fc8a17f113ea7bc7d56a619580d64904a1b667139b1a28c9d4827"
+}

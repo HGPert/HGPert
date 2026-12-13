@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "cell_line": "A375",
+  "device": "cpu",
+  "epochs_requested": 1,
+  "seed": 13,
+  "torch": "2.4.0+cu121",
+  "prediction_shape": [
+    2,
+    978
+  ],
+  "test_gene_profiles": 1,
+  "test_drug_profiles": 1,
+  "prediction_parity_verified": true,
+  "optimizer_steps": 1,
+  "data_directory": "example",
+  "model_directory": "model"
+}
